@@ -31,6 +31,9 @@ Linux:
 Windows:
 `python gui.py`
 
+## License
+This project is licensed under GPLv3. Pls. see [LICENSE](LICENSE) for more details.
+
 ## Thank You
 Thank you for checking out the SCP Document Generator. I hope you find this cool!
 
