@@ -1,6 +1,9 @@
 # Copyright (C) 2026 jaeldev
 # SPDX-License-Identifier: GPL-3.0-only
 
+# AI DISCLAMER:
+# I used AI for gui.py
+
 import os
 import subprocess
 import sys

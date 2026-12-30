@@ -1,6 +1,8 @@
 # Copyright (C) 2026 jaeldev
 # SPDX-License-Identifier: GPL-3.0-only
 
+# No AI here
+
 from docxtpl import DocxTemplate
 from docx.opc.exceptions import PackageNotFoundError
 from pathlib import Path
