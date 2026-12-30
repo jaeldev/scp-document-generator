@@ -33,4 +33,5 @@ Windows:
 
 ## Thank You
 Thank you for checking out the SCP Document Generator. I hope you find this cool!
+
 Special thanks to Any-Vanilla6233 for providing the templates required for the program!
