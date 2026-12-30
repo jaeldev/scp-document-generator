@@ -1,20 +1,36 @@
 # SCP Document Generator
-A simple document generator specifically for SCP documents using Python with docxtpl and wxPython.
-
-## Description
-For the CLI, it has command-line flags just for the GUI.
-For the GUI, you just fill out the forms and it outputs the document with the name you want it.
+A Python tool that generates SCP Word documents from a template, with a command-line interface and a GUI.
 
 ## Build
-**Windows:**
+### Windows:
+
 ```bash
 py -m pip install wxPython docxtpl
 ```
-**Linux:**
+### Linux:
+
 Debian/Ubuntu:
 ```bash
 sudo apt install python3-wxgtk4.0 python3-docxtpl
 ```
 
+## Run
+### CLI:
+
+Linux:
+`python3 main.py`
+
+Windows:
+`python main.py`
+
+### GUI:
+
+Linux:
+`python3 gui.py`
+
+Windows:
+`python gui.py`
+
 ## Thank You
 Thank you for checking out the SCP Document Generator. I hope you find this cool!
+
