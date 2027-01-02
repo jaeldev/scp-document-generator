@@ -1,4 +1,4 @@
-# Copyright (C) 2026 jaeldev
+# Copyright (C) 2027 jaeldev
 # SPDX-License-Identifier: GPL-3.0-only
 
 # No AI here
